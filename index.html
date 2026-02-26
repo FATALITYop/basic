@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mir Abdullah Butt | Portfolio</title>
+  <style>
+    :root {
+      --primary:#1f3c88;
+      --secondary:#f5f7fb;
+      --text:#222;
+      --muted:#666;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    body {
+      background: var(--secondary);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: #fff;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      font-size: 1.8rem;
+    }
+    header p {
+      color: #dce3ff;
+    }
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      margin-bottom: 1rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary);
+      display: inline-block;
+      padding-bottom: 0.2rem;
+    }
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      margin-bottom: 1.5rem;
+    }
+    ul {
+      list-style: none;
+    }
+    ul li {
+      margin-bottom: 0.5rem;
+    }
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.5rem 1.5rem;
+    }
+    .experience-item, .project-item {
+      margin-bottom: 1rem;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer {
+      background: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+      border-top: 1px solid #ddd;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+    @media (max-width:600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- PHOTO PLACEHOLDER -->
+    <img src="profile-placeholder.jpg" alt="Profile Photo Placeholder">
+    <h1>Mir Abdullah Butt</h1>
+    <p>ICS Student | Aspiring Software & Web Developer</p>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="card">
+      <p>
+        I am an ICS student at Army Public College, Jhelum, with a strong interest in
+        programming and software development. I have experience with C, C++, and the
+        fundamentals of web development, along with a solid understanding of computer
+        systems and the software development lifecycle.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card skills">
+      <ul>
+        <li>C Programming</li>
+        <li>C++ Programming</li>
+        <li>Java (Basics)</li>
+        <li>HTML</li>
+        <li>CSS</li>
+      </ul>
+      <ul>
+        <li>Web Development Basics</li>
+        <li>Software Development Lifecycle</li>
+        <li>Version Control (Git)</li>
+        <li>API Development (Basics)</li>
+        <li>Computer Systems Knowledge</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+      <div class="experience-item">
+        <strong>Student Developer</strong>
+        <p class="muted">Academic Projects & Practice</p>
+        <p>
+          Gained hands-on experience through academic coursework and personal practice,
+          focusing on programming fundamentals, problem-solving, and basic web development
+          projects using HTML, CSS, and JavaScript.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <div class="project-item">
+        <strong>Web Development Practice Projects</strong>
+        <p class="muted">HTML, CSS, JavaScript</p>
+        <p>
+          Created small responsive web pages to practice layout design, styling, and basic
+          interactivity.
+        </p>
+        <!-- PROJECT LINK PLACEHOLDER -->
+        <p><a href="#">View Project</a></p>
+      </div>
+      <div class="project-item">
+        <strong>Programming Exercises</strong>
+        <p class="muted">C & C++</p>
+        <p>
+          Implemented logic-based programs and algorithms as part of coursework and self-study.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p>Email: yt.fatality.gaming.official@gmail.com</p>
+    <p>Phone: 03302242505</p>
+    <p>
+      <!-- SOCIAL LINKS PLACEHOLDERS -->
+      <a href="#">GitHub</a> |
+      <a href="#">LinkedIn</a> |
+      <a href="#">Portfolio</a>
+    </p>
+    <p class="muted">Jinnah Town, Near Y-Cross, Cantt, Jhelum</p>
+  </footer>
+
+</body>
+</html>
